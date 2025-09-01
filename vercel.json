@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "redirects": [
+    { "source": "/old-blog", "destination": "/blog", "permanent": true },
+    { "source": "/old-profile", "destination": "/profile", "permanent": true },
+    { "source": "/legacy/(.*)", "destination": "/blog/$1", "permanent": true }
+  ]
+}
+
+
